@@ -1,0 +1,14 @@
+{
+  "title": "I",
+  "name": "Ida",
+  "since": 2022,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 12,
+      "day": 4
+    }
+  ]
+}

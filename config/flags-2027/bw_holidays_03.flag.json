@@ -1,0 +1,47 @@
+{
+  "title": "Osterferien",
+  "column": 2,
+  "type": "school-holiday",
+  "range": [
+    {
+      "month": 3,
+      "day": 25
+    },
+    {
+      "month": 3,
+      "day": 26
+    },
+    {
+      "month": 3,
+      "day": 27
+    },
+    {
+      "month": 3,
+      "day": 28
+    },
+    {
+      "month": 3,
+      "day": 29
+    },
+    {
+      "month": 3,
+      "day": 30
+    },
+    {
+      "month": 3,
+      "day": 31
+    },
+    {
+      "month": 4,
+      "day": 1
+    },
+    {
+      "month": 4,
+      "day": 2
+    },
+    {
+      "month": 4,
+      "day": 3
+    }
+  ]
+}

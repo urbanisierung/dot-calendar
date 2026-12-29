@@ -1,0 +1,14 @@
+{
+  "title": "M",
+  "name": "Mila",
+  "since": 2018,
+  "column": 0,
+  "type": "birthday",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 2,
+      "day": 19
+    }
+  ]
+}

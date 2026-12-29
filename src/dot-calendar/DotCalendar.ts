@@ -190,12 +190,17 @@ export class DotCalendar {
 
   private getDotFlag(month: number, day: number, column: number) {
     if (this.properties.flags) {
-      const dotFlag = this.properties.flags.find(
+      const dotFlags = this.properties.flags.filter(
         flag =>
           flag.column === column &&
           flag.range.find(r => r.month === month && r.day === day)
       );
-      return dotFlag;
+      const titled = dotFlags.filter(flag => flag.showTitle);
+      if (titled.length > 1 && titled[0] === dotFlags[0]) {
+        // several birthdays on one day share the dot
+        return { ...titled[0], title: titled.map(flag => flag.title).join("+") };
+      }
+      return dotFlags[0];
     }
     return undefined;
   }

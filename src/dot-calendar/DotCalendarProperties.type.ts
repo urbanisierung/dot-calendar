@@ -26,6 +26,12 @@ export interface DotCalendarProperties {
 
 export interface DotFlag {
   title: string;
+  /** Full name, used by the poster designs instead of the initials in `title`. */
+  name?: string;
+  /** Short form of a long title. */
+  short?: string;
+  /** Birth or wedding year, used to show the age. */
+  since?: number;
   showTitle?: boolean;
   column: number;
   type: string;

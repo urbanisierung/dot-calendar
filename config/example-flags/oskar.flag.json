@@ -1,0 +1,14 @@
+{
+  "title": "O",
+  "name": "Oskar",
+  "since": 2015,
+  "column": 0,
+  "type": "birthday",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 6,
+      "day": 8
+    }
+  ]
+}

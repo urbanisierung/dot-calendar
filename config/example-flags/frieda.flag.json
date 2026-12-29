@@ -1,0 +1,14 @@
+{
+  "title": "F",
+  "name": "Frieda",
+  "since": 1988,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 8,
+      "day": 12
+    }
+  ]
+}

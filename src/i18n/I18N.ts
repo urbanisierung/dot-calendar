@@ -5,6 +5,7 @@ const fs = require("fs");
 export interface Store {
   days: Map<number, string>;
   months: Map<number, string>;
+  labels: Record<string, string>;
 }
 
 export class I18N {
@@ -36,7 +37,8 @@ export class I18N {
     months.set(12, data.months.december);
     const store: Store = {
       days,
-      months
+      months,
+      labels: data.labels
     };
     this.stores.set(language, store);
   }

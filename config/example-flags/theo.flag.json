@@ -1,0 +1,14 @@
+{
+  "title": "T",
+  "name": "Theo",
+  "since": 2019,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 8,
+      "day": 12
+    }
+  ]
+}

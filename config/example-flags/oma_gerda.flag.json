@@ -1,0 +1,14 @@
+{
+  "title": "OG",
+  "name": "Oma Gerda",
+  "since": 1955,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 1,
+      "day": 22
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "L",
+  "name": "Lina",
+  "since": 1990,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 3,
+      "day": 9
+    }
+  ]
+}

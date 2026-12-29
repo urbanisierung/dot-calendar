@@ -1,0 +1,17 @@
+{
+  "title": "raster",
+  "design": "raster",
+  "year": 2027,
+  "language": "DE",
+  "width": 4961,
+  "height": 3508,
+  "palette": {
+    "paper": "#FFFFFF",
+    "ink": "#111111",
+    "accent": "#E3001B",
+    "weekend": "#ECECEC",
+    "line": "#BDBDBD",
+    "family": "#FFD500",
+    "birthday": "#8CCBF2"
+  }
+}

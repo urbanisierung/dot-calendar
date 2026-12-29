@@ -1,0 +1,28 @@
+{
+  "title": "spirale",
+  "design": "spirale",
+  "year": 2027,
+  "language": "DE",
+  "width": 4961,
+  "height": 3508,
+  "palette": {
+    "ground": "#24112B",
+    "text": "#FFF6EC",
+    "sun": "#FFC93C",
+    "birthday": "#FF5D8F"
+  },
+  "monthColors": [
+    "#8CC8FF",
+    "#9FB4FF",
+    "#7FE0C3",
+    "#A5DF6B",
+    "#D3E25A",
+    "#FFD84D",
+    "#FFB43B",
+    "#FF8D52",
+    "#FF7466",
+    "#F77FB0",
+    "#CE95F0",
+    "#9FAAFF"
+  ]
+}

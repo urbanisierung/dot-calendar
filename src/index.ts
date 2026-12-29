@@ -1,14 +1,37 @@
+import "dotenv/config";
+import * as fs from "fs";
+import { DesignCalendar } from "./designs/DesignCalendar";
+import { DesignProperties } from "./designs/DesignProperties.type";
 import { DotCalendar } from "./dot-calendar/DotCalendar";
 import { ConfigLoader } from "./utils/config.loader";
 import { v4 } from "uuid";
-import { DotCalendarProperties } from "dot-calendar/DotCalendarProperties.type";
+import { DotCalendarProperties } from "./dot-calendar/DotCalendarProperties.type";
 import { Colors } from "./utils/colors";
 import { Utils } from "./utils/utils";
 
+const YEAR = 2027;
+const CONFIG_DIR = `${__dirname}/../config`;
+const OUTPUT_DIR = `${__dirname}/../generated`;
+
+/**
+ * Personal flags such as birthdays stay out of this repository. They are read from
+ * PRIVATE_FLAGS (several folders separated by ","), or else from config/private-flags.
+ */
+function privateFlagPaths(): string[] {
+  if (process.env.PRIVATE_FLAGS) {
+    return process.env.PRIVATE_FLAGS.split(",");
+  }
+  const defaultPath = `${CONFIG_DIR}/private-flags`;
+  return fs.existsSync(defaultPath) ? [defaultPath] : [];
+}
+
 function renderFromConfig() {
   const configLoader = new ConfigLoader();
-  const path = __dirname + "/../config";
   const configs = [
+    "riso.json",
+    "spirale.json",
+    "raster.json",
+    "farbfelder.json",
     "classic-white.json",
     "contemporary-and-bold.json",
     "cool-and-fresh.json",
@@ -17,18 +40,20 @@ function renderFromConfig() {
     "kawaii.json",
     "gray-champion.json",
   ];
-  const flagPath = path + "/" + "flags-2025";
-  const flagPathPrivate = path + "/" + "private-flags";
+  const flagPaths = [`${CONFIG_DIR}/flags-${YEAR}`, ...privateFlagPaths()];
+  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 
   configs.forEach((configFileName) => {
-    const configFile = path + "/" + configFileName;
-    const config = configLoader.readConfigWithFlags(
-      configFile,
-      flagPath,
-      flagPathPrivate
+    const config: any = configLoader.readConfigWithFlags(
+      `${CONFIG_DIR}/${configFileName}`,
+      ...flagPaths
     );
-    const dotCalendar = new DotCalendar(config);
-    dotCalendar.create().save(`/../../generated/${config.title}.png`);
+    config.year = YEAR;
+    if (config.design) {
+      new DesignCalendar(config as DesignProperties).save(OUTPUT_DIR);
+    } else {
+      new DotCalendar(config).create().save(`/../../generated/${config.title}.png`);
+    }
   });
 }
 
@@ -51,7 +76,7 @@ function renderWithColors(colorScheme: string[]) {
 
   const prop: DotCalendarProperties = {
     title: v4(),
-    year: 2025,
+    year: YEAR,
     language: "DE",
     weekendColor,
     general: {

@@ -21,5 +21,13 @@
     "october": "October",
     "november": "November",
     "december": "December"
+  },
+  "labels": {
+    "family": "Family",
+    "birthday": "Birthday",
+    "birthdays": "Birthdays",
+    "bankHoliday": "Public holiday",
+    "schoolHoliday": "School holidays",
+    "bankHolidays": "Public holidays"
   }
 }

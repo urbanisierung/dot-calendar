@@ -1,0 +1,11 @@
+{
+  "title": "Beweglicher Ferientag",
+  "column": 2,
+  "type": "school-holiday",
+  "range": [
+    {
+      "month": 3,
+      "day": 24
+    }
+  ]
+}

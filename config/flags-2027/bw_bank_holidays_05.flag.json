@@ -1,0 +1,12 @@
+{
+  "title": "Christi Himmelfahrt",
+  "short": "Himmelfahrt",
+  "column": 2,
+  "type": "bank-holiday",
+  "range": [
+    {
+      "month": 5,
+      "day": 6
+    }
+  ]
+}

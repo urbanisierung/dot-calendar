@@ -38,12 +38,44 @@ To create calendars from the sample configurations simply run the following comm
 npm run start
 ```
 
+The results are written to `generated`.
+
+## Designs
+
+A config with a `design` key renders one of the poster designs as a 300 dpi PNG and as a vector PDF, both in A3 landscape. The colors are in the `palette` and `monthColors` of the config.
+
+| Design | What it is |
+| --- | --- |
+| [`riso`](./config/riso.json) | The classic columns with three dots per day, in three spot colors |
+| [`spirale`](./config/spirale.json) | The whole year as one spiral, with lists of all dates |
+| [`raster`](./config/raster.json) | One line per month, aligned by weekday |
+| [`farbfelder`](./config/farbfelder.json) | Twelve color fields with a month grid each |
+
+![riso](./examples/riso.png)
+![spirale](./examples/spirale.png)
+![raster](./examples/raster.png)
+![farbfelder](./examples/farbfelder.png)
+
+The names in these examples are made up, see [config/example-flags](./config/example-flags). The fonts in `assets/fonts` are licensed under the SIL Open Font License.
+
+## Birthdays and other personal flags
+
+Personal flags do not belong in this repository. Put them in `config/private-flags`, which git ignores, or point to other folders:
+
+```bash
+PRIVATE_FLAGS=../dot-calendar-flags/birthdays npm run start
+```
+
+`name` and `since` (the birth year) are optional. The poster designs use them to show full names and ages. Flags of type `birthday` are highlighted as family, `birthday2` is for everybody else.
+
 ## Config Creator
 
 ```bash
-# adjust ./src/utils/config-creator.ts
-npm run generate:config
+# add the school holidays of the year to ./src/utils/config-creator.ts first
+npm run generate:config -- 2027
 ```
+
+This writes the public and school holidays of Baden-Württemberg to `config/flags-<year>`. The public holidays are calculated. To render another year, also change `YEAR` in `src/index.ts`.
 
 ## Customizations
 

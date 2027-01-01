@@ -1,0 +1,67 @@
+{
+  "title": "Pfingstferien",
+  "column": 2,
+  "type": "school-holiday",
+  "range": [
+    {
+      "month": 5,
+      "day": 15
+    },
+    {
+      "month": 5,
+      "day": 16
+    },
+    {
+      "month": 5,
+      "day": 17
+    },
+    {
+      "month": 5,
+      "day": 18
+    },
+    {
+      "month": 5,
+      "day": 19
+    },
+    {
+      "month": 5,
+      "day": 20
+    },
+    {
+      "month": 5,
+      "day": 21
+    },
+    {
+      "month": 5,
+      "day": 22
+    },
+    {
+      "month": 5,
+      "day": 23
+    },
+    {
+      "month": 5,
+      "day": 24
+    },
+    {
+      "month": 5,
+      "day": 25
+    },
+    {
+      "month": 5,
+      "day": 26
+    },
+    {
+      "month": 5,
+      "day": 27
+    },
+    {
+      "month": 5,
+      "day": 28
+    },
+    {
+      "month": 5,
+      "day": 29
+    }
+  ]
+}

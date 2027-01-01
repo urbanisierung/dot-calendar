@@ -1,0 +1,12 @@
+{
+  "title": "Heilige Drei Könige",
+  "short": "Hl. 3 Könige",
+  "column": 2,
+  "type": "bank-holiday",
+  "range": [
+    {
+      "month": 1,
+      "day": 6
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "J",
+  "name": "Jonas",
+  "since": 1979,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 10,
+      "day": 8
+    }
+  ]
+}

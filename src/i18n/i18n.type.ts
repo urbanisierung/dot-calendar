@@ -1,4 +1,5 @@
 export interface I18NTypes {
+  labels: Record<string, string>;
   days: {
     monday: string;
     tuesday: string;

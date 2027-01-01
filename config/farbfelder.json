@@ -1,0 +1,29 @@
+{
+  "title": "farbfelder",
+  "design": "farbfelder",
+  "year": 2027,
+  "language": "DE",
+  "width": 4961,
+  "height": 3508,
+  "palette": {
+    "side": "#23204F",
+    "ink": "#23204F",
+    "white": "#FFFFFF",
+    "family": "#E5243B",
+    "birthday": "#2D5BE3"
+  },
+  "monthColors": [
+    "#9BD3F5",
+    "#F9B4CF",
+    "#8FDCBC",
+    "#FFD23F",
+    "#FF9A76",
+    "#6FC7E8",
+    "#FFC02E",
+    "#FF8A5C",
+    "#C9B6F2",
+    "#FFAE42",
+    "#F59BB6",
+    "#7FD1C4"
+  ]
+}

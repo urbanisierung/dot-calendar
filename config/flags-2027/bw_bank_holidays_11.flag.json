@@ -1,0 +1,12 @@
+{
+  "title": "2. Weihnachtsfeiertag",
+  "short": "2. Feiertag",
+  "column": 2,
+  "type": "bank-holiday",
+  "range": [
+    {
+      "month": 12,
+      "day": 26
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Faschingsferien",
+  "column": 2,
+  "type": "school-holiday",
+  "range": [
+    {
+      "month": 2,
+      "day": 6
+    },
+    {
+      "month": 2,
+      "day": 7
+    },
+    {
+      "month": 2,
+      "day": 8
+    },
+    {
+      "month": 2,
+      "day": 9
+    },
+    {
+      "month": 2,
+      "day": 10
+    },
+    {
+      "month": 2,
+      "day": 11
+    },
+    {
+      "month": 2,
+      "day": 12
+    },
+    {
+      "month": 2,
+      "day": 13
+    }
+  ]
+}

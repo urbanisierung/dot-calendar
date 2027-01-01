@@ -1,0 +1,14 @@
+{
+  "title": "P",
+  "name": "Papa",
+  "since": 1984,
+  "column": 0,
+  "type": "birthday",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 9,
+      "day": 23
+    }
+  ]
+}

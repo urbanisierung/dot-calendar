@@ -1,0 +1,14 @@
+{
+  "title": "OK",
+  "name": "Opa Karl",
+  "since": 1952,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 4,
+      "day": 14
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "P",
+  "name": "Paul",
+  "since": 1991,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 5,
+      "day": 20
+    }
+  ]
+}

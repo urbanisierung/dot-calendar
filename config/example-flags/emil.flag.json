@@ -1,0 +1,14 @@
+{
+  "title": "E",
+  "name": "Emil",
+  "since": 2020,
+  "column": 1,
+  "type": "birthday2",
+  "showTitle": true,
+  "range": [
+    {
+      "month": 7,
+      "day": 16
+    }
+  ]
+}

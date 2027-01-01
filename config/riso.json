@@ -1,0 +1,19 @@
+{
+  "title": "riso",
+  "design": "riso",
+  "year": 2027,
+  "language": "DE",
+  "width": 4961,
+  "height": 3508,
+  "palette": {
+    "paper": "#FFFFFF",
+    "ink": "#1C1B2E",
+    "blue": "#2F4FE0",
+    "coral": "#FF6F5E",
+    "coralLight": "#FFC2B8",
+    "coralDark": "#D93A28",
+    "yellow": "#FFD02E",
+    "weekend": "#E9EDFB",
+    "line": "#AEB6DE"
+  }
+}
